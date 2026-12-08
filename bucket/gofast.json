@@ -1,0 +1,22 @@
+{
+    "version": "0.8.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/go-fast-docs/go-fast/releases/download/v0.8.1/gofast_0.8.1_windows_amd64.zip",
+            "bin": [
+                "gofast.exe"
+            ],
+            "hash": "7b589f6136af31d2eb97406e253656d9bf9695eb7585071e4bc93c97ebbe09a5"
+        },
+        "arm64": {
+            "url": "https://github.com/go-fast-docs/go-fast/releases/download/v0.8.1/gofast_0.8.1_windows_arm64.zip",
+            "bin": [
+                "gofast.exe"
+            ],
+            "hash": "e72a7e22f287a2e5cc4c6791989426f17132db05856f8cf9fa4e411fad57e3b7"
+        }
+    },
+    "homepage": "https://github.com/go-fast-docs/go-fast",
+    "license": "MIT",
+    "description": "Reads documents of many formats into one model of text, tables and places"
+}
