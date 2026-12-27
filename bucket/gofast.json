@@ -1,19 +1,19 @@
 {
-    "version": "0.17.1",
+    "version": "0.18.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/go-fast-docs/go-fast/releases/download/v0.17.1/gofast_0.17.1_windows_amd64.zip",
+            "url": "https://github.com/go-fast-docs/go-fast/releases/download/v0.18.0/gofast_0.18.0_windows_amd64.zip",
             "bin": [
                 "gofast.exe"
             ],
-            "hash": "c2075b7af369a7d1179eed2b0ee87f2a6f687bd28da4ba9b943a7e668040ff16"
+            "hash": "aa12f17df0c1133b761b13ffc6af16be5fb7b252abefff965ffe8835cc5a6d23"
         },
         "arm64": {
-            "url": "https://github.com/go-fast-docs/go-fast/releases/download/v0.17.1/gofast_0.17.1_windows_arm64.zip",
+            "url": "https://github.com/go-fast-docs/go-fast/releases/download/v0.18.0/gofast_0.18.0_windows_arm64.zip",
             "bin": [
                 "gofast.exe"
             ],
-            "hash": "c771ea8811e915934c99e2aeb6a3f085343a704a35633bc33fe116bb55739e4f"
+            "hash": "a0f3acac40fae7b6b30ec16c18040c7cf2072423d69136182c50f0292c97380e"
         }
     },
     "homepage": "https://github.com/go-fast-docs/go-fast",
